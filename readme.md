@@ -34,3 +34,13 @@ for the first time
 ```bash 
 git push -u origin main
 ```
+
+
+```mermaid
+graph LR;
+  untracked -- "git add" --> staged;
+  staged    -- "???"     --> tracked/comitted;
+
+%% стрелка без текста для примера: 
+  A --> B;
+```
